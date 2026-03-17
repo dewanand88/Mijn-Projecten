@@ -1,4 +1,4 @@
-# Mijn-Projectengraph TD
+graph TD
     %% Hoofdstructuur
     A[Algemeen Beheer] --> B[IT & Systeembeheer]
     A --> C[Productie & Exploitatie]
@@ -16,7 +16,6 @@
     subgraph Operationeel [Productie & Logistiek]
         C --> C1(Kweekproces)
         C --> C2(Verpakking & Labels)
-        C1 --> C1a[Temperatuurbeheer]
     end
 
     %% Financiën
@@ -26,7 +25,7 @@
         D1 --> D1b[Lasserijkas]
     end
 
-    %% Styling voor overzicht (kleuren)
+    %% Kleuren
     style A fill:#f9f,stroke:#333,stroke-width:2px
     style B fill:#bbf,stroke:#333
     style C fill:#bfb,stroke:#333
